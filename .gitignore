@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.out
+*.log
+
+# Go build
+/bin/
+/vendor/
+
+# Environment files
+.env
+
+# OS
+.DS_Store
+Thumbs.db
